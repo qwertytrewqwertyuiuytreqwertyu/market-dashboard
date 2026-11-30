@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 15:52:47",
+  "updated_at": "2026-11-30 16:37:12",
   "rows": [
     {
       "type": "us_index",
@@ -10,8 +10,8 @@
       "change": "114.71",
       "change_pct": "1.60%",
       "market_cap": "",
-      "asof_kst": "2026-11-29 15:52:47 | FinanceCharts download (failed)",
-      "fetched_at_kst": "2026-11-29 15:52:47"
+      "asof_kst": "2026-11-30 16:37:12 | FinanceCharts download (failed)",
+      "fetched_at_kst": "2026-11-30 16:37:12"
     },
     {
       "type": "us_index",
@@ -22,8 +22,8 @@
       "change": "543.70",
       "change_pct": "2.31%",
       "market_cap": "101.55 T USD",
-      "asof_kst": "2026-11-29 15:52:47 | Nasdaq Screener download",
-      "fetched_at_kst": "2026-11-29 15:52:47"
+      "asof_kst": "2026-11-30 16:37:12 | Nasdaq Screener download",
+      "fetched_at_kst": "2026-11-30 16:37:12"
     }
   ]
 }
