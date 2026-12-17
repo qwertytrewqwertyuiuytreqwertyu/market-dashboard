@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-16 20:32:51",
+  "updated_at": "2026-12-17 14:27:30",
   "rows": [
     {
       "type": "us_index",
       "code": "S&P 500",
-      "date": "20261215",
-      "value": "6893.46",
-      "prev_value": "6984.58",
-      "change": "-91.12",
-      "change_pct": "-1.30%",
+      "date": "20261216",
+      "value": "6974.08",
+      "prev_value": "6893.46",
+      "change": "80.62",
+      "change_pct": "1.17%",
       "market_cap": "",
-      "asof_kst": "2026-12-16 20:32:51 | FinanceCharts download (failed)",
-      "fetched_at_kst": "2026-12-16 20:32:51"
+      "asof_kst": "2026-12-17 14:27:30 | FinanceCharts download (failed)",
+      "fetched_at_kst": "2026-12-17 14:27:30"
     },
     {
       "type": "us_index",
       "code": "NASDAQ Composite",
-      "date": "20261215",
-      "value": "23106.43",
-      "prev_value": "23308.75",
-      "change": "-202.32",
-      "change_pct": "-0.87%",
-      "market_cap": "98.83 T USD",
-      "asof_kst": "2026-12-16 20:32:51 | Nasdaq Screener download",
-      "fetched_at_kst": "2026-12-16 20:32:51"
+      "date": "20261216",
+      "value": "23448.50",
+      "prev_value": "23106.43",
+      "change": "342.07",
+      "change_pct": "1.48%",
+      "market_cap": "99.82 T USD",
+      "asof_kst": "2026-12-17 14:27:30 | Nasdaq Screener download",
+      "fetched_at_kst": "2026-12-17 14:27:30"
     }
   ]
 }
